@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduMentor AI — Your Study Companion</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-icon">E</div><div><strong>EduMentor AI</strong><small>Your learning companion</small></div></div>
+      <button class="new-chat" id="newChat">＋ New conversation</button>
+      <div class="side-label">STUDY TOOLS</div>
+      <button class="tool" data-prompt="Explain a difficult topic step by step, with a simple example.">✦ Explain a topic</button>
+      <button class="tool" data-prompt="Help me create a focused study plan for this week. Ask me about my subjects and deadlines if needed.">▦ Study planner</button>
+      <button class="tool" data-prompt="Quiz me on a topic. Ask one question at a time and wait for my answer.">◉ Practice quiz</button>
+      <button class="tool" data-prompt="Help me summarize my notes into key points and revision questions.">≡ Summarize notes</button>
+      <div class="sidebar-note">Designed to help you understand, practice and learn.</div>
+    </aside>
+    <main class="main">
+      <header><span class="mobile-brand">EduMentor AI</span><span class="status">● AI study assistant</span></header>
+      <section class="welcome" id="welcome">
+        <div class="hero-icon">✦</div>
+        <h1>What are you learning today?</h1>
+        <p>Ask a question, explore a concept, or prepare for your next exam.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Explain Java OOP concepts with practical examples."><b>Learn programming</b><span>Understand a concept with examples</span></button>
+          <button class="suggestion" data-prompt="Create a 7-day study plan for my upcoming exams."><b>Build a study plan</b><span>Organize my learning schedule</span></button>
+          <button class="suggestion" data-prompt="Give me a 5-question quiz on SQL joins, one question at a time."><b>Test my knowledge</b><span>Practice and improve</span></button>
+          <button class="suggestion" data-prompt="Teach me how to approach solving a coding problem, step by step."><b>Solve a problem</b><span>Learn how to reason through it</span></button>
+        </div>
+      </section>
+      <section class="messages" id="messages" aria-live="polite"></section>
+      <form class="composer" id="chatForm">
+        <textarea id="messageInput" rows="1" placeholder="Ask EduMentor anything..." aria-label="Your message"></textarea>
+        <button id="sendBtn" type="submit" aria-label="Send message">↑</button>
+        <div class="disclaimer">AI can make mistakes. Check important information with reliable sources.</div>
+      </form>
+    </main>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
